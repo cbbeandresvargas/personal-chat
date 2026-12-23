@@ -1,0 +1,11 @@
+name = "personal-chat"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "personal-chat-db"
+database_id = "REEMPLAZA_CON_TU_DATABASE_ID" # lo imprime `npm run db:create`
+
+[ai]
+binding = "AI"
